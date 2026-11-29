@@ -7,7 +7,7 @@ set wallpapers (find $wallpaper_dir -type f \( -iname "*.jpg" -o -iname "*.png" 
 
 # Emptyness check
 if test (count $wallpapers) -eq 0
-    echo "Нет обоев в папке $wallpaper_dir"
+    echo "There's no wallappers in $wallpaper_dir"
     exit 1
 end
 

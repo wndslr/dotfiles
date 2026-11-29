@@ -138,7 +138,7 @@ hl.config({
 
 -- Touchpad OFF default
 hl.device({
-	name = "Свой ID тачпада",
+	name = "touchpad ID",
 	enabled = false,
 })
 
@@ -168,8 +168,8 @@ hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 hl.bind(mainMod .. " + F12", hl.dsp.exec_cmd("hyprshot -m output --clipboard-only"))
 
 -- Keyboard brightness
-hl.bind(mainMod .. " + F7", hl.dsp.exec_cmd("brightnessctl --device='название подсветки' set 100%"))
-hl.bind(mainMod .. " + F6", hl.dsp.exec_cmd("brightnessctl --device='название подсветки' set 0%"))
+hl.bind(mainMod .. " + F7", hl.dsp.exec_cmd("brightnessctl --device='lightning name' set 100%"))
+hl.bind(mainMod .. " + F6", hl.dsp.exec_cmd("brightnessctl --device='lightning name' set 0%"))
 
 -- Brightness
 hl.bind(mainMod .. " + F5", hl.dsp.exec_cmd("brightnessctl set 64500"))
@@ -190,14 +190,14 @@ hl.bind("SUPER + A", hl.dsp.exec_cmd("fish -c '~/.config/hypr/set-wallpaper.fish
 hl.bind(
 	"SUPER + F8",
 	hl.dsp.exec_cmd(
-		"fish -c \"hyprctl eval 'hl.device({ name=\\\"Свой ID тачпада\\\", enabled=false })'; and hyprctl eval 'hl.config({ input = { sensitivity = -0.8 } })'\""
+		"fish -c \"hyprctl eval 'hl.device({ name=\\\"touchpad ID\\\", enabled=false })'; and hyprctl eval 'hl.config({ input = { sensitivity = -0.8 } })'\""
 	)
 )
 -- Touchpad ON
 hl.bind(
 	"SUPER + F9",
 	hl.dsp.exec_cmd(
-		"fish -c \"hyprctl eval 'hl.device({ name=\\\"Свой ID тачпада\\\", enabled=true })'; and hyprctl eval 'hl.config({ input = { sensitivity = 0 } })'\""
+		"fish -c \"hyprctl eval 'hl.device({ name=\\\"touchpad ID\\\", enabled=true })'; and hyprctl eval 'hl.config({ input = { sensitivity = 0 } })'\""
 	)
 )
 

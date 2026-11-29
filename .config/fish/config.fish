@@ -22,13 +22,13 @@ function touchpadmode
     hyprctl eval 'hl.config({ input = { sensitivity = 0 } })'
 end
 
-# Узнать свой ID: hyprctl devices | grep -i touchpad
+# hyprctl devices | grep -i touchpad
 function offtouch
-    hyprctl eval 'hl.device({ name="Свой ID тачпада", enabled=false })'
+    hyprctl eval 'hl.device({ name="touchpad ID", enabled=false })'
 end
 
 function ontouch
-    hyprctl eval 'hl.device({ name="Свой ID тачпада", enabled=true })'
+    hyprctl eval 'hl.device({ name="touchpad ID", enabled=true })'
 end
 
 function bat60
@@ -42,15 +42,15 @@ function bat100
 end
 
 function archScreen
-    echo "Удаляю прошлые скрины..."
+    echo "Deleting previous snapshots..."
     sleep 2
     sudo timeshift --delete-all
-    echo "Удаление прошло успешно!"
+    echo "Snapshots deleted successfully!"
     sleep 1
-    echo "Начало скрина системы..."
+    echo "Creating a system snapshot..."
     set now (date "+%d-%m-%Y %H:%M:%S")
-    sudo timeshift --create --comments "Бэкап за $now"
-    echo "Скрин успешно создан!"
+    sudo timeshift --create --comments "System backup $now"
+    echo "Snapshot created successfully!"
 end
 
 function update
