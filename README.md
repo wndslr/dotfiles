@@ -18,10 +18,11 @@
 ## Installing packages
 ### Install yay
 ```bash
+cd ~
 sudo pacman -S --needed git base-devel
 git clone https://aur.archlinux.org/yay.git
 cd yay
-makepkg -Si
+makepkg -si
 ```
 ### Programs
 ```bash
@@ -39,9 +40,10 @@ yay -S asusctl
 ## Installing configs
 
 ```bash
-git clone https://github.com/wndslr/Arch-Linux-Hyprland.git ~/Arch-Linux-Hyprland
-cd ~/Arch-Linux-Hyprland/
-# I recommend reviewing the script before running it it's a good practice
+cd ~
+git clone https://github.com/wndslr/dotfiles.git ~/wndslr-dotfiles
+cd ~/wndslr-dotfiles
+# I recommend reviewing the script before running it, it's a good practice
 chmod +x install.sh
 ./install.sh
 # Existing ~/.config/<app> dirs are backed up automatically as
@@ -58,8 +60,8 @@ sudo ./install.sh
 ```
 Apply my config:
 ```bash
-cd ~/Arch-Linux-Hyprland/.sddm
-cp theme.conf /usr/share/sddm/themes/where_is_my_sddm_theme_qt5/theme.conf
+cd ~/wndslr-dotfiles/.sddm
+cp theme.conf /usr/share/sddm/themes/where_is_my_sddm_theme/theme.conf
 ```
 
 ---
@@ -170,3 +172,4 @@ The scripts live in the fish config.
 If you want, you can add fastfetch output to your terminal on startup, but personally I think it just eats up useful space, especially on a small laptop screen.
 ```bash
 sudo pacman -S fastfetch
+```
