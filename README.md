@@ -109,7 +109,7 @@ Triggered with `Super + A`.
 | `Super + W` | Close window |
 | `Super + L` | Lock screen |
 | `Super + D` | Toggle Waybar |
-| Super + X | Detach window |
+| `Super + X` | Detach window |
 | `Super + M` | Exit Hyprland |
 
 ### Screenshots (hyprshot)
