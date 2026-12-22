@@ -1,7 +1,7 @@
 ## Components
 
 | Role | Program |
-|------|---------|
+| ------ | --------- |
 | Window Manager | [Hyprland](https://hyprland.org/) |
 | Status Bar | [Waybar](https://github.com/Alexays/Waybar) |
 | Terminal | [Kitty](https://sw.kovidgoyal.net/kitty/) |
@@ -15,8 +15,11 @@
 | Display Manager | [SDDM](https://github.com/sddm/sddm) + [where-is-my-sddm-theme](https://github.com/stepanzubkov/where-is-my-sddm-theme) |
 
 ---
+
 ## Installing packages
+
 ### Install yay
+
 ```bash
 cd ~
 sudo pacman -S --needed git base-devel
@@ -24,17 +27,23 @@ git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
 ```
+
 ### Programs
+
 ```bash
 yay -S zen-browser-bin hyprshot clipse brightnessctl cpupower timeshift telegram-desktop thunar udiskie swaync playerctl
 ```
+
 ```bash
 yay -S hyprland waybar kitty neovim wofi hyprlock hyprpaper awww fish
 ```
+
 If you're on ASUS
+
 ```bash
 yay -S asusctl
 ```
+
 ---
 
 ## Installing configs
@@ -49,16 +58,20 @@ chmod +x install.sh
 # Existing ~/.config/<app> dirs are backed up automatically as
 # ~/.config/<app>.bak.<timestamp> before being overwritten.
 ```
+
 ## SDDM theme
 
 Install the theme:
+
 ```bash
 git clone https://github.com/stepanzubkov/where-is-my-sddm-theme.git
 cd where-is-my-sddm-theme
 chmod +x install.sh
 sudo ./install.sh
 ```
+
 Apply my config:
+
 ```bash
 cd ~/wndslr-dotfiles/.sddm
 cp theme.conf /usr/share/sddm/themes/where_is_my_sddm_theme/theme.conf
@@ -80,7 +93,7 @@ Triggered with `Super + A`.
 ### Apps
 
 | Keybind | Action |
-|---------|--------|
+| --------- | -------- |
 | `Super + Q` | Open terminal |
 | `Super + E` | File manager |
 | `Super + R` | Launcher (wofi) |
@@ -92,10 +105,11 @@ Triggered with `Super + A`.
 ### System
 
 | Keybind | Action |
-|---------|--------|
+| --------- | -------- |
 | `Super + W` | Close window |
 | `Super + L` | Lock screen |
 | `Super + D` | Toggle Waybar |
+| Super + X | Detach window |
 | `Super + M` | Exit Hyprland |
 
 ### Screenshots (hyprshot)
@@ -108,7 +122,7 @@ Triggered with `Super + A`.
 ### Audio
 
 | Keybind | Action |
-|---------|--------|
+| --------- | -------- |
 | `Super + F1` | Mute |
 | `Super + F2` | Volume −10% |
 | `Super + F3` | Volume +10% |
@@ -123,7 +137,7 @@ Triggered with `Super + A`.
 ### Navigation
 
 | Keybind | Action |
-|---------|--------|
+| --------- | -------- |
 | `Super + ←↑↓→` | Focus window |
 | `Super + 1–0` | Switch workspace |
 | `Super + Shift + 1–0` | Move window to workspace |
@@ -145,6 +159,7 @@ and require `asusctl` + `brightnessctl`:
 - Fish functions `offtouch` / `ontouch` touchpad (you'll need to swap in your own device id)
 
 Find your touchpad device id:
+
 ```bash
 hyprctl devices | grep -i touchpad
 ```
@@ -154,7 +169,7 @@ hyprctl devices | grep -i touchpad
 ## Fish functions
 
 | Function | Action |
-|----------|--------|
+| ---------- | -------- |
 | `update` | `yay -Syu` |
 | `performance` | CPU performance mode |
 | `powersave` | CPU power-saving mode |
@@ -165,11 +180,13 @@ hyprctl devices | grep -i touchpad
 You'll want to tune the sensitivity for yourself (it ranges from -1 to 1).
 
 The scripts live in the fish config.
+
 ```bash
 ~/.config/fish/config.fish
 ```
 
 If you want, you can add fastfetch output to your terminal on startup, but personally I think it just eats up useful space, especially on a small laptop screen.
+
 ```bash
 sudo pacman -S fastfetch
 ```
