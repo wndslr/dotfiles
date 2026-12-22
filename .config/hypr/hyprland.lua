@@ -160,6 +160,15 @@ hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("telegram-desktop"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 
+hl.bind(mainmod .. " + X", function()
+	local monitor = hl.get_active_monitor()
+	hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
+	hl.dispatch(hl.dsp.window.resize({
+		x = math.floor(monitor.width * 0.6),
+		y = math.floor(monitor.height * 0.6),
+	}))
+end)
+
 -- Clipse
 hl.bind("SUPER + V", hl.dsp.exec_cmd("kitty --class clipse -e clipse"))
 
